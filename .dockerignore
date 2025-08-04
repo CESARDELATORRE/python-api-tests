@@ -1,0 +1,53 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation
+README.md
+*.md
+
+# Development files
+.devcontainer/
+devcontainer.json
+Dockerfile
+.well-known/
+
+# Test files
+test_*.py
+*_test.py
+
+# License files
+LICENSE*
+
+# CI/CD
+.github/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
